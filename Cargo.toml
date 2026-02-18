@@ -1,0 +1,16 @@
+[package]
+name = "cnctd_appstore"
+version = "0.1.0"
+edition = "2021"
+authors = ["Connected Dot Inc.", "Kyle Ebner <kyle@cnctd.world>"]
+description = "App Store Connect API client for TestFlight, builds, and submissions"
+license = "MIT"
+repository = "https://github.com/Connected-Dot/cnctd_appstore"
+
+[dependencies]
+anyhow = "1.0.82"
+jsonwebtoken = { version = "10.2.0", features = ["rust_crypto"] }
+log = "0.4"
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1.0.197", features = ["derive"] }
+serde_json = "1.0.115"
